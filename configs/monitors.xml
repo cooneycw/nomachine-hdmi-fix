@@ -1,0 +1,25 @@
+<monitors version="2">
+  <configuration>
+    <logicalmonitor>
+      <x>0</x>
+      <y>0</y>
+      <scale>1</scale>
+      <primary>yes</primary>
+      <monitor>
+        <monitorspec>
+          <!-- Update these values for your HDMI dummy plug -->
+          <!-- Find yours with: grep "DFP-0" /var/log/Xorg.*.log | grep connected -->
+          <connector>HDMI-0</connector>
+          <vendor>FL_</vendor>
+          <product>HDMI2K</product>
+          <serial></serial>
+        </monitorspec>
+        <mode>
+          <width>1920</width>
+          <height>1080</height>
+          <rate>60.00</rate>
+        </mode>
+      </monitor>
+    </logicalmonitor>
+  </configuration>
+</monitors>
